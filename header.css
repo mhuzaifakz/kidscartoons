@@ -1,0 +1,32 @@
+header {
+    display: grid;
+    grid-template-columns: 30% 70%;
+    width: 100%;
+    height: 25%;
+    border-bottom: 1px solid red;
+}
+header .website-name {
+    width: 30%;
+    height: auto;
+}
+header .website-name img {
+    width: 100%;
+    height: 100%;
+}
+header nav {
+   padding: 80px;
+    text-align: center;
+}
+header nav a {
+    text-decoration: none;
+    color: red;
+    font-size: 32px;
+    padding: 0 50px 0 50px;
+    transition: all 2s ease;
+}
+header nav a:hover {
+    border-bottom: 2px solid red;
+    transform: scale(1.2);
+    padding: 0px;
+    color: orange;
+}

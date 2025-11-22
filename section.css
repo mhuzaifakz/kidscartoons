@@ -1,0 +1,101 @@
+section {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 30% 70%;
+}
+.side-bar {
+    display: block;
+    border-right: 1px solid red;
+    width: 100%;
+    height: auto;
+    text-align: center;
+    margin-bottom: 40%;
+}
+.side-bar button {
+    display: block;
+    width: 28%;
+    padding: 32px;
+    background-color: red;
+    color: white;
+    border-radius: 12px;
+    border-color: none;
+    border: none;
+    margin-top: 22px;
+    margin-bottom: 22px;
+    margin-left: 15%;
+    margin-right: 15%;
+    justify-content: center;
+    transition: all 1.5s ease;
+    transition: transform 8s;
+}
+.side-bar button:hover {
+    background-color: orange;
+    transform: rotate(360deg);
+}
+.contant {
+    width: 65%;
+    height: auto;
+    position: relative;
+    margin: 0;
+    padding: 0;
+}
+.contant-part-one , .contant-part-two , .contant-part-three{
+    padding: 16px;
+}
+
+.new-img {
+    border-radius: 100%; 
+    width: 125px;
+    height: 125px;
+}
+.contant {
+    display: grid;
+    grid-template-columns: 35% 35%;
+}
+.contant-part-one a {
+    color: white;
+    text-shadow: 2px 2px 4px red;
+    text-decoration: none;
+    text-align: center;
+    font-size: xx-large;
+    transition: all 1.3s ease;
+}
+.contant-part-two a {
+    color: white;
+    text-shadow: 2px 2px 4px red;
+    text-decoration: none;
+    text-align: center;
+    font-size: xx-large;
+    transition: all 1.3s ease;
+}
+.contant-part-three a {
+    color: white;
+    text-shadow: 2px 2px 4px red;
+    text-decoration: none;
+    text-align: center;
+    font-size: xx-large;
+    transition: all 1.3s ease;
+}
+.contant h1 {
+    color: red;
+    text-decoration: dashed;
+    font-size: 40px;
+    text-shadow: 2px 5px 2px pink;
+    height: 40px;
+}
+.contant-part-two a:hover, .contant-part-one a:hover , .contant-part-three a:hover {
+    color: white;
+    text-shadow: 2px 2px 2px orange;
+    cursor:no-drop;  
+}
+
+.latest-cotant-one , .latest-cotant-two {
+    width: 100%;
+
+}
+.contant-part-one , .contant-part-two , .contant-part-three {
+    border-right: 1px solid red;
+}
+/* .famous-video {
+    width: 1;
+} */

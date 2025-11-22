@@ -1,0 +1,56 @@
+ body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    footer {
+      background-color: red;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    .footer-content {
+      max-width: 1000px;
+      margin: auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-section {
+      flex: 30% 30% 200px;
+      margin: 10px;
+    }
+
+    h3, h4 {
+      margin-bottom: 10px;
+    }
+
+    .icons-nav a {
+      color: orange;
+      text-decoration: none;
+      margin: 0 8px;
+      font-size: 18px;
+      
+    }
+
+    .icons-nav a:hover {
+      color: white;
+    }
+
+    .icons i {
+      margin: 0 8px;
+      font-size: 22px;
+      color: white;
+    }
+
+    .copyright {
+      background-color: white;
+      color: red;
+      padding: 10px 0;
+      font-size: 14px;
+      margin-top: 10px;
+
+    }
