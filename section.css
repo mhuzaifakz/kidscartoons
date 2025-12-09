@@ -26,11 +26,10 @@ section {
     margin-right: 15%;
     justify-content: center;
     transition: all 1.5s ease;
-    transition: transform 8s;
 }
 .side-bar button:hover {
     background-color: orange;
-    transform: rotate(360deg);
+    transform:scale(1.2);
 }
 .contant {
     width: 65%;
